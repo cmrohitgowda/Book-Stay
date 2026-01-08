@@ -1,9 +1,6 @@
 import connectDB from "./config/database.js";
-
-import "@dotenvx/dotenvx/config"; //require("dotenv"):loads the dotenv library(npm i dotenv). .config() actually performs the loading of environment variables
-import express from "express";
-
-const app = express();
+import app from "./app.js";
+import "@dotenvx/dotenvx/config"; //@dotenvx/dotenvx:loads the @dotenvx/dotenvx library. '/config()' actually performs the loading of environment variables
 
 connectDB();
 
